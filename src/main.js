@@ -47,7 +47,9 @@ function guideView() {
 }
 
 function workCard(work) {
-  return `<a href="#/work/${work.id}" class="work-card"><div class="work-card__image" data-image-frame><img src="${assetUrl(work.thumbnail || work.image)}" alt="${work.title}" loading="lazy" decoding="async" /><span class="image-loader" aria-hidden="true"><i></i><b>作品载入中</b></span><span class="work-card__action">${pageCopy('chapter', 'workCardAction', '点击观看作品')} ${icons.arrow}</span></div><div><h2>${work.title}</h2><p>${work.artist}</p></div></a>`;
+  const title = String(work.title || '').trim();
+  const imageAlt = title || `${work.artist}临摹习作`;
+  return `<a href="#/work/${work.id}" class="work-card"><div class="work-card__image" data-image-frame><img src="${assetUrl(work.thumbnail || work.image)}" alt="${imageAlt}" loading="lazy" decoding="async" /><span class="image-loader" aria-hidden="true"><i></i><b>作品载入中</b></span><span class="work-card__action">${pageCopy('chapter', 'workCardAction', '点击观看作品')} ${icons.arrow}</span></div><div>${title ? `<h2>${title}</h2>` : ''}<p>${work.artist}</p></div></a>`;
 }
 
 function studentGroups(chapterWorks) {
@@ -127,13 +129,15 @@ function detailView(work) {
   const descriptionHtml = hasArtworkDetail(work.description)
     ? `<section class="work-description"><h3>${pageCopy('detail', 'descriptionHeading', '作品简介')}</h3><p>${work.description}</p></section>`
     : '';
+  const title = String(work.title || '').trim();
+  const imageAlt = title || `${work.artist}临摹习作`;
   return `<main class="page page--detail">
     ${header({ title: pageCopy('detail', 'headerTitle', '作品详情'), detail: true, back: `#/chapter/${work.chapter}` })}
     ${guidePanel(work.chapter)}
-    <div class="detail-art" data-image-frame><img src="${assetUrl(work.image)}" alt="${work.title}" fetchpriority="high" decoding="async" /><span class="image-loader" aria-hidden="true"><i></i><b>作品载入中</b></span><canvas class="detail-paint-reveal" data-detail-paint data-artwork="${assetUrl(work.image)}" aria-hidden="true"></canvas></div>
+    <div class="detail-art" data-image-frame><img src="${assetUrl(work.image)}" alt="${imageAlt}" fetchpriority="high" decoding="async" /><span class="image-loader" aria-hidden="true"><i></i><b>作品载入中</b></span><canvas class="detail-paint-reveal" data-detail-paint data-artwork="${assetUrl(work.image)}" aria-hidden="true"></canvas></div>
     <article class="detail-copy">
       <p class="detail-chapter">${chapter.title}</p>
-      <h1>${work.title}</h1>
+      ${title ? `<h1>${title}</h1>` : ''}
       <h2>${work.artist}</h2>
       <div class="detail-info-card">
         ${metadataHtml}
