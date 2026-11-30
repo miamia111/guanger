@@ -198,6 +198,12 @@
       "intro": "陈欢，进修于星海音乐学院，现为钢琴教师。曾独自钻研绘画，如今在陈致远老师的指导下得到更为专业的点拨，令我受益匪浅。\n\n我的作品多在临习与观察中展开，体味建筑与山水独有的气韵。常年与音乐相伴，让我对节奏、层次与情绪氛围格外敏感，也不自觉将这份感受带入画面。\n\n音乐与绘画本自相通。在琴音与笔墨之间，习画于我，不只是学习技法，更是换一种方式重新感知生活。"
     },
     {
+      "id": "student-chen-yue",
+      "name": "陈悦",
+      "role": "参展学生",
+      "intro": "陈悦，毕业于福州外语外贸学院，平素喜爱绘画。"
+    },
+    {
       "id": "student-5f908096840d",
       "name": "浮云游子",
       "role": "参展学生",
@@ -539,6 +545,30 @@
       "thumbnail": "/artworks/dong-rifu-file-02-thumb.jpg",
       "image": "/artworks/dong-rifu-file-02-large.jpg",
       "description": ""
+    },
+    {
+      "id": "dong-rifu-canal-04",
+      "chapter": "mastery",
+      "title": "运河（四）",
+      "artist": "董日福",
+      "year": "资料待补",
+      "size": "尺寸待补",
+      "medium": "布面油画",
+      "thumbnail": "/artworks/dong-rifu-canal-04-thumb.webp",
+      "image": "/artworks/dong-rifu-canal-04-large.webp",
+      "description": "作品资料将在后续补充。"
+    },
+    {
+      "id": "dong-rifu-sacre-coeur",
+      "chapter": "mastery",
+      "title": "蒙马特圣心堂",
+      "artist": "董日福",
+      "year": "资料待补",
+      "size": "尺寸待补",
+      "medium": "布面油画",
+      "thumbnail": "/artworks/dong-rifu-sacre-coeur-thumb.webp",
+      "image": "/artworks/dong-rifu-sacre-coeur-large.webp",
+      "description": "作品资料将在后续补充。"
     },
     {
       "id": "old-lane",
@@ -1403,6 +1433,18 @@
       "thumbnail": "/artworks/xiang-yiqi-pending-01-thumb.webp",
       "image": "/artworks/xiang-yiqi-pending-01-large.webp",
       "description": "一朵朵盛开的花，承载着孩子对美好世界的想象。透过缤纷的色彩与自由的笔触，将生活中的美丽与幸福收藏在花瓶里，让每一朵花都绽放出独一无二的生命力。"
+    },
+    {
+      "id": "chen-yue-yunnan-impression",
+      "chapter": "voices",
+      "title": "云南印象",
+      "artist": "陈悦",
+      "year": "资料待补",
+      "size": "40 × 50 cm",
+      "medium": "帆布油画",
+      "thumbnail": "/artworks/chen-yue-yunnan-impression-thumb.webp",
+      "image": "/artworks/chen-yue-yunnan-impression-large.webp",
+      "description": "源自 2023 年和好友远行拍下的风景。雪山古村，民风质朴，难忘的山野与美食，满是珍贵回忆，于是提笔，绘下这一幅习作。"
     }
   ],
   "settings": {
